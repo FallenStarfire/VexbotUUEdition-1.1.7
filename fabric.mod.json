@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "vexbotuuedition",
+  "version": "${version}",
+  "name": "VexbotUUEdition",
+  "description": "VexBot addon: /vexbot null weapons - Ender Pearl Orbital and Wither Skull Orbital rods.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.nullarmy.NullArmy"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "vexbot": "*"
+  },
+  "mixins": [
+    "vexbotuuedition.mixins.json"
+  ]
+}
