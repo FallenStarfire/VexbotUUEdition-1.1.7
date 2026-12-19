@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "vexbotplus",
+  "version": "${version}",
+  "name": "Vexbot +",
+  "description": "Vexbot + : VexBot addon - Ender Pearl / Wither Skull orbitals, null soldier kit and more.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.nullarmy.NullArmy"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "fabric-api": "*",
+    "vexbot": "*"
+  },
+  "mixins": [
+    "vexbotplus.mixins.json"
+  ]
+}
